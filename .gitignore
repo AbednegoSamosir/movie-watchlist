@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment files - NEVER commit these (contain passwords)
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor folders
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
